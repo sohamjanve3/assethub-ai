@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AssetHub AI — Search Once. Find Everywhere.</title>
+  <!-- Google Fonts: Playfair Display for editorial headings, Outfit for sleek UI -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Decorative Glows -->
+  <div class="glow-bg glow-1"></div>
+  <div class="glow-bg glow-2"></div>
+
+  <!-- Header Section -->
+  <header>
+    <div class="header-container">
+      <div class="logo">
+        <span class="logo-accent">AssetHub</span> <span class="logo-main">AI</span>
+      </div>
+      <nav>
+        <button class="nav-tab active" id="tab-discover" onclick="switchTab('discover')">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          Discover
+        </button>
+        <button class="nav-tab" id="tab-workspaces" onclick="switchTab('workspaces')">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+          Workspaces
+        </button>
+        <button class="nav-tab" id="tab-settings" onclick="switchTab('settings')">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          System Settings
+        </button>
+      </nav>
+      <div class="user-profile" id="user-profile-section">
+        <!-- Loaded via JS -->
+        <span class="user-badge plan-free">Free User (30 Searches/mo)</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Container -->
+  <main class="container">
+
+    <!-- TAB 1: DISCOVER -->
+    <section id="view-discover" class="tab-view active">
+      <div class="hero-section">
+        <h1>Search Once. <br><span class="serif italic gold">Find Everywhere.</span></h1>
+        <p class="hero-subtitle">Discover 3D furniture, lighting, and decor across Sketchfab and curated design houses using AI semantic intent.</p>
+        
+        <!-- Large Search Bar -->
+        <div class="search-wrapper">
+          <form id="search-form" onsubmit="handleSearchSubmit(event)">
+            <input type="text" id="search-input" placeholder="Describe the item you need (e.g. 'Warm wood Japandi dining chairs for 6 people')..." autocomplete="off">
+            <button type="submit" class="search-btn">
+              <span>Find Assets</span>
+            </button>
+          </form>
+          
+          <!-- Live AI Intent Preview -->
+          <div id="ai-intent-indicator" class="ai-intent-indicator hidden">
+            <span class="ai-badge">AI Semantic Parser:</span>
+            <div id="ai-intent-chips" class="ai-intent-chips">
+              <!-- Dynamically populated -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Style Recommendations -->
+        <div class="quick-styles">
+          <span class="muted-label">Popular Styles:</span>
+          <button class="style-chip" onclick="quickSearch('Japandi style furniture')">Japandi</button>
+          <button class="style-chip" onclick="quickSearch('Scandinavian oak')">Scandinavian</button>
+          <button class="style-chip" onclick="quickSearch('Mid-Century Modern wood storage')">Mid-Century</button>
+          <button class="style-chip" onclick="quickSearch('Industrial steel lighting')">Industrial</button>
+          <button class="style-chip" onclick="quickSearch('Luxury marble table')">Luxury</button>
+        </div>
+
+        <!-- Recent Searches (Phase 1.5) -->
+        <div class="quick-styles hidden" id="recent-searches-container" style="margin-top: 1.2rem;">
+          <span class="muted-label">Recent Searches:</span>
+          <div id="recent-searches-chips" style="display: inline-flex; gap: 0.5rem; flex-wrap: wrap;"></div>
+        </div>
+      </div>
+
+      <!-- Main Results Panel -->
+      <div class="catalog-layout">
+        <!-- Left Sidebar Filters -->
+        <aside class="sidebar-filters">
+          <div class="filter-group">
+            <h3>Refine Assets</h3>
+            <button class="clear-filters-btn" onclick="clearFilters()">Reset Filters</button>
+          </div>
+
+          <!-- Category filter -->
+          <div class="filter-group">
+            <label class="filter-label">Asset Category</label>
+            <select id="filter-category" onchange="runFilterChange()">
+              <option value="">All Categories</option>
+              <option value="Sofa">Sofa</option>
+              <option value="Chair">Chair</option>
+              <option value="Table">Table</option>
+              <option value="Lighting">Lighting</option>
+              <option value="Rug">Rug</option>
+              <option value="Decor">Decor</option>
+              <option value="Plant">Plant</option>
+              <option value="Storage">Storage</option>
+            </select>
+          </div>
+
+          <!-- Style filter -->
+          <div class="filter-group">
+            <label class="filter-label">Aesthetic Style</label>
+            <select id="filter-style" onchange="runFilterChange()">
+              <option value="">All Styles</option>
+              <option value="Modern">Modern</option>
+              <option value="Scandinavian">Scandinavian</option>
+              <option value="Industrial">Industrial</option>
+              <option value="Bohemian">Bohemian</option>
+              <option value="Luxury">Luxury</option>
+              <option value="Japandi">Japandi</option>
+              <option value="Mid-Century">Mid-Century</option>
+            </select>
+          </div>
+
+          <!-- Price filter -->
+          <div class="filter-group">
+            <label class="filter-label">License Type</label>
+            <div class="checkbox-wrapper">
+              <input type="checkbox" id="filter-free" onchange="runFilterChange()" checked>
+              <label for="filter-free">Free Assets Only</label>
+            </div>
+          </div>
+
+          <!-- Polycount filter -->
+          <div class="filter-group">
+            <label class="filter-label">Max Polygon Count</label>
+            <input type="range" id="filter-polys" min="5000" max="100000" step="5000" value="100000" oninput="updatePolyLabel(this.value)" onchange="runFilterChange()">
+            <div class="range-labels">
+              <span>Low-Poly</span>
+              <span id="poly-val">Any (100k)</span>
+            </div>
+          </div>
+
+          <!-- Sources filter -->
+          <div class="filter-group">
+            <label class="filter-label">Aggregated Platforms</label>
+            <div class="checkbox-wrapper">
+              <input type="checkbox" id="src-curated" onchange="runFilterChange()" checked>
+              <label for="src-curated">AssetHub Curated Seed</label>
+            </div>
+            <div class="checkbox-wrapper">
+              <input type="checkbox" id="src-sketchfab" onchange="runFilterChange()" checked>
+              <label for="src-sketchfab">Sketchfab Public API</label>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Grid Content -->
+        <section class="results-container">
+          <div class="results-header">
+            <h2 id="results-count-title">Curated Showcase</h2>
+            <div class="results-sorting">
+              <select id="sort-select" onchange="sortResults()">
+                <option value="relevance">Sort By: Relevance</option>
+                <option value="low-poly">Polygons: Low to High</option>
+                <option value="high-poly">Polygons: High to Low</option>
+                <option value="alphabetical">Name: A-Z</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Loading state -->
+          <div id="results-loader" class="loader-container hidden">
+            <div class="spinner"></div>
+            <p>Gemini is parsing intent and fetching assets...</p>
+          </div>
+
+          <!-- Results Grid -->
+          <div id="results-grid" class="results-grid">
+            <!-- Dynamically injected cards -->
+          </div>
+
+          <!-- Empty State -->
+          <div id="empty-state" class="empty-state hidden">
+            <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <h3>No models match your search</h3>
+            <p id="empty-state-message">Try broadening your keywords, clearing filters, or requesting a different design style.</p>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- TAB 2: WORKSPACES (Phase 1.5) -->
+    <section id="view-workspaces" class="tab-view">
+      <div class="workspace-header-layout">
+        <div>
+          <h1>Design <span class="serif italic gold">Workspaces</span></h1>
+          <p class="muted">Organize 3D models into collections mapped to client rooms. Perform room analysis to check for missing items.</p>
+        </div>
+        <button class="btn-primary" onclick="openNewProjectModal()">+ Create Workspace</button>
+      </div>
+
+      <div class="workspace-dashboard">
+        <!-- Left Side: Workspaces list -->
+        <div class="projects-sidebar">
+          <h3>Your Projects</h3>
+          <div id="projects-list" class="projects-list-items">
+            <!-- Dynamically populated -->
+          </div>
+        </div>
+
+        <!-- Right Side: Selected Project View -->
+        <div class="project-details-panel">
+          <div id="no-project-selected" class="empty-state">
+            <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+            <h3>Select a Project</h3>
+            <p>Choose an active room design from the left sidebar or create a new client board.</p>
+          </div>
+
+          <div id="project-workspace-content" class="project-workspace-content hidden">
+            <!-- Project Title & Actions -->
+            <div class="project-title-bar">
+              <div>
+                <span class="project-room-tag" id="active-project-room">Living Room</span>
+                <h2 id="active-project-name">Modern Lounge Space</h2>
+                <p id="active-project-desc" class="muted">No description provided.</p>
+              </div>
+              <div class="project-actions" style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+                <button class="btn-primary" id="btn-sync-project" onclick="syncProjectModels()">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4v5h.582m15.356 2A8.001 8.001 0 1121.21 8H18"/></svg>
+                  Sync to Disk
+                </button>
+                <button class="btn-secondary" id="btn-open-folder" onclick="openDownloadsFolder()" disabled>
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 19a2 2 0 01-2-2V7a2 2 0 012-2h4l2 2h4a2 2 0 012 2v1M5 19h14a2 2 0 002-2v-5a2 2 0 00-2-2H9l-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  Open Folder
+                </button>
+                <button class="btn-secondary" onclick="exportCSV()">
+                  <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                  Export CSV
+                </button>
+                <button class="btn-danger" id="btn-delete-project">Delete Board</button>
+              </div>
+            </div>
+
+            <!-- Sync progress loader panel -->
+            <div id="sync-progress-banner" class="db-status-bar hidden" style="border-left-color: var(--blue); margin-top: 1rem;">
+              <div style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                <div>
+                  <h4 id="sync-status-title" style="margin-bottom: 0.2rem; font-family: 'Outfit', sans-serif;">Syncing 3D Assets...</h4>
+                  <p id="sync-status-msg" class="muted" style="font-size: 0.85rem; margin: 0;">Connecting to assets and creating directories.</p>
+                </div>
+                <div class="spinner-mini" id="sync-status-spinner"></div>
+              </div>
+            </div>
+
+            <!-- Main Workspace content split -->
+            <div class="workspace-grid-layout">
+              
+              <!-- Saved Assets List -->
+              <div class="saved-assets-section">
+                <h3>Saved 3D Assets (<span id="saved-assets-count">0</span>)</h3>
+                
+                <div id="saved-assets-grid" class="saved-assets-grid">
+                  <!-- Dynamically populated saved cards -->
+                </div>
+                
+                <div id="saved-assets-empty" class="empty-state-mini">
+                  <p>No models bookmarked in this project. Go to the "Discover" tab, search, and save some assets to start!</p>
+                </div>
+              </div>
+
+              <!-- AI Gap Analyzer panel -->
+              <div class="gap-analyzer-section">
+                <div class="gap-header">
+                  <h3>AI Room Gap Analysis</h3>
+                  <button class="btn-sparkle" id="btn-run-gap" onclick="triggerGapAnalysis()">
+                    <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.286L13 21l-2.286-6.857L5 12l5.714-2.286L13 3z"/></svg>
+                    Analyze Space
+                  </button>
+                </div>
+                
+                <div id="gap-loader" class="loader-container-mini hidden">
+                  <div class="spinner-mini"></div>
+                  <p>Analyzing matching categories...</p>
+                </div>
+
+                <div id="gap-intro" class="gap-intro">
+                  <p>Click <strong>Analyze Space</strong> to let Gemini scan your saved assets and identify gaps in your furniture scheme.</p>
+                </div>
+
+                <div id="gap-results" class="gap-results hidden">
+                  <div class="gap-details-summary">
+                    <p>Detected Design Style: <strong class="gold" id="gap-style-val">Japandi</strong></p>
+                    <p>Detected Room Layout: <strong id="gap-room-val">Living Room</strong></p>
+                  </div>
+                  <div class="gap-chips-container" id="gap-chips">
+                    <!-- Recommended chips will load here -->
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: SYSTEM SETTINGS -->
+    <section id="view-settings" class="tab-view">
+      <div class="settings-card">
+        <h2>Developer & System Config</h2>
+        <p class="muted">Configure keys, view cached queries, or reset the local JSON mock database.</p>
+        
+        <form id="settings-form" onsubmit="saveSettings(event)" style="margin-top: 2rem;">
+          <div class="form-group">
+            <label>Google Gemini API Key</label>
+            <input type="password" id="cfg-gemini-key" placeholder="Enter AI API Key (sk-... or AIzaSy...)" autocomplete="off">
+            <span class="hint">Left blank: the application will parse filters using a local regex parser.</span>
+          </div>
+
+          <div class="form-group">
+            <label>Supabase URL</label>
+            <input type="text" id="cfg-supabase-url" placeholder="https://xxxx.supabase.co">
+          </div>
+
+          <div class="form-group">
+            <label>Supabase Anon Key</label>
+            <input type="password" id="cfg-supabase-key" placeholder="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...">
+            <span class="hint">Left blank: the system uses data/local_db.json file database storage.</span>
+          </div>
+
+          <div class="form-actions" style="margin-top: 2rem;">
+            <button type="submit" class="btn-primary">Apply Settings</button>
+            <button type="button" class="btn-secondary" onclick="resetLocalDB()">Reset Local JSON DB</button>
+          </div>
+        </form>
+
+        <div class="db-status-bar" style="margin-top: 3rem;">
+          <h3>Connection Info</h3>
+          <p>Database Engine: <strong class="gold" id="info-db-mode">LOCAL FILE (JSON)</strong></p>
+          <p>Gemini Parser Status: <strong id="info-ai-status">DISABLED (FALLBACK ONLINE)</strong></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ASSET PREVIEW MODAL -->
+  <div id="preview-modal" class="modal hidden">
+    <div class="modal-overlay" onclick="closeModal()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <div class="modal-body-layout">
+        <!-- Large image -->
+        <div class="modal-media">
+          <div id="modal-img-container" class="modal-img-container">
+            <!-- Dynamic image or CSS card -->
+          </div>
+        </div>
+        <!-- Meta Details -->
+        <div class="modal-info">
+          <span class="asset-source-badge" id="modal-source-badge">Curated</span>
+          <h2 id="modal-title">Japandi Boucle Chair</h2>
+          
+          <div class="style-category-meta">
+            <span class="tag-meta" id="modal-category">Category: Chair</span>
+            <span class="tag-meta" id="modal-style">Style: Japandi</span>
+          </div>
+
+          <div class="technical-table">
+            <div class="tech-row">
+              <span>Polygon Count</span>
+              <span id="modal-polys" class="tech-val">12,500</span>
+            </div>
+            <div class="tech-row">
+              <span>License</span>
+              <span id="modal-license" class="tech-val">CC-BY</span>
+            </div>
+            <div class="tech-row">
+              <span>Price Tier</span>
+              <span id="modal-price" class="tech-val">Free</span>
+            </div>
+          </div>
+
+          <!-- Saving to Workspace action -->
+          <div class="workspace-saver-box">
+            <h3>Add to Workspace</h3>
+            <div class="form-group-mini">
+              <select id="modal-project-select">
+                <!-- Loaded projects options -->
+              </select>
+            </div>
+            <div class="form-group-mini">
+              <input type="text" id="modal-bookmark-notes" placeholder="e.g. 'Use this for client moodboard accent'">
+            </div>
+            <button class="btn-primary w-100" onclick="saveAssetToActiveProject()">Save to Project</button>
+          </div>
+
+          <a href="#" target="_blank" id="modal-source-cta" class="btn-secondary w-100 text-center" style="margin-top: 1rem; display: block; box-sizing: border-box;">
+            Visit External Source
+          </a>
+        </div>
+      </div>
+      <!-- Similar Assets Carousel (Phase 2) -->
+      <div class="modal-similar-section">
+        <h3>Similar Assets</h3>
+        <div class="similar-assets-carousel" id="modal-similar-assets">
+          <!-- Dynamically populated -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NEW PROJECT MODAL -->
+  <div id="new-project-modal" class="modal hidden">
+    <div class="modal-overlay" onclick="closeNewProjectModal()"></div>
+    <div class="modal-content-small">
+      <button class="modal-close" onclick="closeNewProjectModal()">&times;</button>
+      <h2>Create Design Workspace</h2>
+      <form id="new-project-form" onsubmit="handleNewProject(event)">
+        <div class="form-group">
+          <label>Workspace/Project Name</label>
+          <input type="text" id="new-proj-name" placeholder="e.g. Master Bedroom, Delhi Villa" required>
+        </div>
+        <div class="form-group">
+          <label>Room Category</label>
+          <select id="new-proj-room" required>
+            <option value="Living Room">Living Room</option>
+            <option value="Bedroom">Bedroom</option>
+            <option value="Dining Room">Dining Room</option>
+            <option value="Office">Office</option>
+            <option value="Kitchen">Kitchen</option>
+            <option value="Lobby">Hotel Lobby / Lounge</option>
+            <option value="Bathroom">Bathroom</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Workspace Description (Optional)</label>
+          <textarea id="new-proj-desc" placeholder="Details about client design briefs, preferred color palette, or furniture layouts..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn-primary w-100" style="margin-top: 1rem;">Create Board</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>AssetHub AI v2.0 &middot; Built for Antigravity Workspace &middot; Deep-linking discovery of 3D Models</p>
+  </footer>
+
+  <!-- App Javascript -->
+  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

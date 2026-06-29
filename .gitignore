@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# secrets
+.env
+.env.*
+!.env.example
+
+# downloaded binary assets
+downloads/
+
+# logs / os
+*.log
+.DS_Store

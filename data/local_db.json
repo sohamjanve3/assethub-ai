@@ -1,0 +1,2275 @@
+{
+  "assets": [
+    {
+      "id": "seed-1",
+      "title": "Japandi Boucle Lounge Chair",
+      "category": "Chair",
+      "style": "Japandi",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/japandi-chair",
+      "thumbnail_url": "/images/seed/japandi_chair.png",
+      "tags": [
+        "chair",
+        "japandi",
+        "lounge",
+        "boucle",
+        "oak",
+        "beige",
+        "armchair"
+      ],
+      "polygon_count": 12500,
+      "license": "CC-BY",
+      "is_free": true
+    },
+    {
+      "id": "seed-2",
+      "title": "Scandinavian Oak Dining Table",
+      "category": "Table",
+      "style": "Scandinavian",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/scandi-dining-table",
+      "thumbnail_url": "/images/seed/scandi_table.png",
+      "tags": [
+        "table",
+        "scandinavian",
+        "oak",
+        "wood",
+        "dining",
+        "minimalist"
+      ],
+      "polygon_count": 9800,
+      "license": "CC-BY-NC",
+      "is_free": true
+    },
+    {
+      "id": "seed-3",
+      "title": "Modern Brass Floor Lamp",
+      "category": "Lighting",
+      "style": "Modern",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/modern-floor-lamp",
+      "thumbnail_url": "/images/seed/modern_lamp.png",
+      "tags": [
+        "lighting",
+        "lamp",
+        "floor",
+        "brass",
+        "gold",
+        "modern",
+        "glow"
+      ],
+      "polygon_count": 5400,
+      "license": "CC-BY",
+      "is_free": true
+    },
+    {
+      "id": "seed-4",
+      "title": "Bohemian Textured Diamond Rug",
+      "category": "Rug",
+      "style": "Bohemian",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/boho-shag-rug",
+      "thumbnail_url": "/images/seed/boho_rug.png",
+      "tags": [
+        "rug",
+        "bohemian",
+        "shag",
+        "diamond",
+        "cream",
+        "carpet",
+        "wool"
+      ],
+      "polygon_count": 18000,
+      "license": "CC-BY-ND",
+      "is_free": true
+    },
+    {
+      "id": "seed-5",
+      "title": "Minimalist Linen Sofa",
+      "category": "Sofa",
+      "style": "Japandi",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/minimalist-linen-sofa",
+      "thumbnail_url": null,
+      "tags": [
+        "sofa",
+        "couch",
+        "linen",
+        "living room",
+        "beige",
+        "cosy",
+        "japandi"
+      ],
+      "polygon_count": 28400,
+      "license": "CC-BY",
+      "is_free": true
+    },
+    {
+      "id": "seed-6",
+      "title": "Industrial Metal Bookshelf",
+      "category": "Storage",
+      "style": "Industrial",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/industrial-bookshelf",
+      "thumbnail_url": null,
+      "tags": [
+        "storage",
+        "bookshelf",
+        "shelf",
+        "industrial",
+        "metal",
+        "iron",
+        "wood"
+      ],
+      "polygon_count": 14200,
+      "license": "CC-BY-NC-SA",
+      "is_free": true
+    },
+    {
+      "id": "seed-7",
+      "title": "Mid-Century Walnut Credenza",
+      "category": "Storage",
+      "style": "Mid-Century",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/mid-century-credenza",
+      "thumbnail_url": null,
+      "tags": [
+        "storage",
+        "sideboard",
+        "credenza",
+        "cabinet",
+        "walnut",
+        "mid-century",
+        "retro"
+      ],
+      "polygon_count": 21500,
+      "license": "CC-BY",
+      "is_free": true
+    },
+    {
+      "id": "seed-8",
+      "title": "Luxury Marble Coffee Table",
+      "category": "Table",
+      "style": "Luxury",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/luxury-marble-table",
+      "thumbnail_url": null,
+      "tags": [
+        "table",
+        "coffee table",
+        "marble",
+        "gold",
+        "brass",
+        "luxury",
+        "living room"
+      ],
+      "polygon_count": 34000,
+      "license": "Standard Commercial",
+      "is_free": false
+    },
+    {
+      "id": "seed-9",
+      "title": "Velvet Tuxedo Chesterfield Sofa",
+      "category": "Sofa",
+      "style": "Luxury",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/chesterfield-sofa",
+      "thumbnail_url": null,
+      "tags": [
+        "sofa",
+        "chesterfield",
+        "velvet",
+        "green",
+        "luxury",
+        "tufted",
+        "couch"
+      ],
+      "polygon_count": 46800,
+      "license": "Standard Commercial",
+      "is_free": false
+    },
+    {
+      "id": "seed-10",
+      "title": "Industrial Edison Pendant Light",
+      "category": "Lighting",
+      "style": "Industrial",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/edison-pendant",
+      "thumbnail_url": null,
+      "tags": [
+        "lighting",
+        "pendant",
+        "edison",
+        "hanging lamp",
+        "metal",
+        "wire",
+        "industrial"
+      ],
+      "polygon_count": 7200,
+      "license": "CC-BY",
+      "is_free": true
+    },
+    {
+      "id": "seed-11",
+      "title": "Monstera Deliciosa Indoor Plant",
+      "category": "Plant",
+      "style": "Modern",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/monstera-pot",
+      "thumbnail_url": null,
+      "tags": [
+        "plant",
+        "indoor plant",
+        "monstera",
+        "pot",
+        "green",
+        "foliage",
+        "houseplant"
+      ],
+      "polygon_count": 18900,
+      "license": "CC-BY",
+      "is_free": true
+    },
+    {
+      "id": "seed-12",
+      "title": "Aesthetic Ceramic Vase Trio",
+      "category": "Decor",
+      "style": "Scandinavian",
+      "source": "Curated",
+      "source_url": "https://sketchfab.com/3d-models/ceramic-vases",
+      "thumbnail_url": null,
+      "tags": [
+        "decor",
+        "vase",
+        "ceramic",
+        "beige",
+        "pottery",
+        "scandinavian",
+        "minimalist"
+      ],
+      "polygon_count": 11000,
+      "license": "CC-BY",
+      "is_free": true
+    }
+  ],
+  "projects": [
+    {
+      "id": "default-proj-1",
+      "user_id": "dev-user-id",
+      "name": "Japandi Living Room Lounge",
+      "description": "Warm tones, boucle textures, and natural timber elements for a residential lounge client.",
+      "room_type": "Living Room",
+      "created_at": "2026-05-29T18:21:07.294Z"
+    }
+  ],
+  "project_assets": [
+    {
+      "project_id": "default-proj-1",
+      "asset_id": "seed-1",
+      "notes": "",
+      "added_at": "2026-05-29T18:21:07.297Z"
+    },
+    {
+      "project_id": "default-proj-1",
+      "asset_id": "seed-3",
+      "notes": "Matches the brass accents on the fireplace mantel.",
+      "added_at": "2026-05-29T18:21:07.297Z"
+    }
+  ],
+  "search_cache": [
+    {
+      "query_hash": "19c88d6d67afd52e0eecb8967337719322301d8db93ed4515779d56e2f2a4a96",
+      "query_text": "bed",
+      "parsed_intent": {
+        "category": null,
+        "style": null,
+        "room": "Bedroom",
+        "keywords": [
+          "bed"
+        ],
+        "confidence": "low",
+        "clarification_prompt": "Are you looking for furniture, lighting, or decor items for a specific style (e.g. Modern, Japandi)?"
+      },
+      "results": [
+        {
+          "id": "sketchfab-f8c13a19e84343e7b644c19f7b9488d3",
+          "title": "Hospital Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-f8c13a19e84343e7b644c19f7b9488d3",
+          "thumbnail_url": "https://media.sketchfab.com/models/f8c13a19e84343e7b644c19f7b9488d3/thumbnails/4c6e043a5ae5482d9e9bb2383b35fb89/def95e7134a4422a8633f840bf2ba5b2.jpeg",
+          "tags": [
+            "bed",
+            "rusty",
+            "hospital",
+            "old",
+            "game",
+            "horror"
+          ],
+          "polygon_count": 3988,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-6133c4f9013449b3be945afda90d31de",
+          "title": "Weekend Morning-Woman in bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-6133c4f9013449b3be945afda90d31de",
+          "thumbnail_url": "https://media.sketchfab.com/models/6133c4f9013449b3be945afda90d31de/thumbnails/3a51d3e591444f7bbe919aef905885f0/d6d61490ad224b16bfc35eb370b06679.jpeg",
+          "tags": [
+            "bed",
+            "bedroom",
+            "people",
+            "sleep",
+            "leg",
+            "selfie",
+            "woman",
+            "beautiful",
+            "bedtime",
+            "girl",
+            "photogrammetry",
+            "model"
+          ],
+          "polygon_count": 98967,
+          "license": "Standard",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-0fdc3e04385b45678048faa47789624c",
+          "title": "The Princess' bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-0fdc3e04385b45678048faa47789624c",
+          "thumbnail_url": "https://media.sketchfab.com/models/0fdc3e04385b45678048faa47789624c/thumbnails/b39d80874ac3425c985e2ed777b7ace4/f9537ce384c140ab8f32523a5eb11ba8.jpeg",
+          "tags": [
+            "plant",
+            "cute",
+            "bed",
+            "bedroom",
+            "chest",
+            "whimsical",
+            "colorful",
+            "handpainted",
+            "hand-painted",
+            "stylized"
+          ],
+          "polygon_count": 24308,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-9805033bcb584ff5a0dd00103c9ba326",
+          "title": "Old Hospital Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-9805033bcb584ff5a0dd00103c9ba326",
+          "thumbnail_url": "https://media.sketchfab.com/models/9805033bcb584ff5a0dd00103c9ba326/thumbnails/ef487be97f32469db32c1d07d129f063/3a4ad60c673140039cea24c567b2da4c.jpeg",
+          "tags": [
+            "abandoned",
+            "bed",
+            "games",
+            "unreal",
+            "hospital",
+            "metal",
+            "old",
+            "unity",
+            "game",
+            "lowpoly",
+            "medical",
+            "noai"
+          ],
+          "polygon_count": 2540,
+          "license": "Standard",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-ae5e1a7c8b6b4cc3888acf28598bc894",
+          "title": "Upholstered Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-ae5e1a7c8b6b4cc3888acf28598bc894",
+          "thumbnail_url": "https://media.sketchfab.com/models/ae5e1a7c8b6b4cc3888acf28598bc894/thumbnails/7b733246431946f78f8378e76cbe7d4a/b6108b8074594c03aa0b5855fade5e55.jpeg",
+          "tags": [
+            "modern",
+            "wooden",
+            "style",
+            "bed",
+            "bedside",
+            "bedroom",
+            "dresser",
+            "set",
+            "pillow",
+            "furniture",
+            "gray",
+            "fabric",
+            "comfort",
+            "upholstered",
+            "bedsheet",
+            "architecture",
+            "blender3d",
+            "design",
+            "interior"
+          ],
+          "polygon_count": 245609,
+          "license": "Standard",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-d400b997c8554d43b91bf8bcd8048948",
+          "title": "Kraków's bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-d400b997c8554d43b91bf8bcd8048948",
+          "thumbnail_url": "https://media.sketchfab.com/models/d400b997c8554d43b91bf8bcd8048948/thumbnails/13ff1a33ba02421c9f78ffc56603aae0/448x252.jpeg",
+          "tags": [
+            "cracovians",
+            "folk-art"
+          ],
+          "polygon_count": 853792,
+          "license": "CC0 Public Domain",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-tNmuzuq3QQ6qCFGXmifsO1MLJMa",
+          "title": "Steampunk Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-tNmuzuq3QQ6qCFGXmifsO1MLJMa",
+          "thumbnail_url": "https://media.sketchfab.com/models/tNmuzuq3QQ6qCFGXmifsO1MLJMa/thumbnails/dbcebf9310184e36a9cb0c720ce81dbb/24ff199740924b6682b8f42a941ebe0d.jpeg",
+          "tags": [
+            "steampunk",
+            "bed",
+            "staffpicks",
+            "design"
+          ],
+          "polygon_count": 85440,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-436ad6047bd5492c9cf4fd938394311d",
+          "title": "Children's Bed & Table",
+          "category": "Table",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-436ad6047bd5492c9cf4fd938394311d",
+          "thumbnail_url": "https://media.sketchfab.com/models/436ad6047bd5492c9cf4fd938394311d/thumbnails/301272db7c14491e840b21ce619d0475/b2c6e8040f464b48ae283e583ede74e6.jpeg",
+          "tags": [
+            "furniture",
+            "allegorithmic",
+            "substance",
+            "painter"
+          ],
+          "polygon_count": 1254,
+          "license": "Standard",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-e192841259554d1cabb08c7a8180be9f",
+          "title": "TinyLivingPack",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-e192841259554d1cabb08c7a8180be9f",
+          "thumbnail_url": "https://media.sketchfab.com/models/e192841259554d1cabb08c7a8180be9f/thumbnails/ac7d304e4f4148cbb9f02058b665f531/dedcea21f598402aadc010d24c2e9a05.jpeg",
+          "tags": [
+            "room",
+            "sofa",
+            "bed",
+            "tv",
+            "table",
+            "toilet",
+            "carpet",
+            "asset",
+            "pamir",
+            "livingroom"
+          ],
+          "polygon_count": 16142,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-a9ec9777471b499e97ab52b585764e0c",
+          "title": "Quill - Hoard",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a9ec9777471b499e97ab52b585764e0c",
+          "thumbnail_url": "https://media.sketchfab.com/models/a9ec9777471b499e97ab52b585764e0c/thumbnails/afada06bee9b460a95eadc29c0879adc/56181d86f07a45ddba7dd584fb22c1f4.jpeg",
+          "tags": [
+            "virtual",
+            "reality",
+            "painting",
+            "oculus",
+            "vr",
+            "treasure",
+            "quill",
+            "stylized",
+            "fantasy",
+            "dragon",
+            "gold",
+            "environment"
+          ],
+          "polygon_count": 554070,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-52da52f882e242aba646980e9757ef9f",
+          "title": "bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-52da52f882e242aba646980e9757ef9f",
+          "thumbnail_url": "https://media.sketchfab.com/models/52da52f882e242aba646980e9757ef9f/thumbnails/4def8ac065a442039a87fc16c9ce81ee/2c95e4abc05f48d389f84bbbbbd0aa08.jpeg",
+          "tags": [
+            "bed",
+            "bedroom",
+            "furniture",
+            "model"
+          ],
+          "polygon_count": 1707676,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-b0aa0259376b435fab6645365a7fbd87",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-b0aa0259376b435fab6645365a7fbd87",
+          "thumbnail_url": "https://media.sketchfab.com/models/b0aa0259376b435fab6645365a7fbd87/thumbnails/820970203d8a4588b81fae84aa318861/e7aa2c39b7754a17a0df03d62aa447e9.jpeg",
+          "tags": [
+            "room",
+            "frame",
+            "bed",
+            "scanning",
+            "fighter",
+            "university",
+            "indianapolis",
+            "sleep",
+            "pillow",
+            "indiana",
+            "camp",
+            "blanket",
+            "department",
+            "furniture",
+            "sheet",
+            "fighters",
+            "fire",
+            "ifd",
+            "cot",
+            "connections",
+            "sheets",
+            "iupui",
+            "xr",
+            "purdue",
+            "3d",
+            "scan",
+            "house",
+            "home",
+            "dept"
+          ],
+          "polygon_count": 502094,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-1ebf05f2b2ae4d3cbbaed318c625b237",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-1ebf05f2b2ae4d3cbbaed318c625b237",
+          "thumbnail_url": "https://media.sketchfab.com/models/1ebf05f2b2ae4d3cbbaed318c625b237/thumbnails/949cfaa9df9e44d2a9d1dfa50390de04/4d22914aa3244b7f9bd28d0f0aacf761.jpeg",
+          "tags": [
+            "bed"
+          ],
+          "polygon_count": 10036,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-690711def6994d419a54a6371dc8dfe8",
+          "title": "Children bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-690711def6994d419a54a6371dc8dfe8",
+          "thumbnail_url": "https://media.sketchfab.com/models/690711def6994d419a54a6371dc8dfe8/thumbnails/e955d9779103440a81a29122e5347051/3e74bb0224df43b783ea294d724c6903.jpeg",
+          "tags": [
+            "bed",
+            "bedroom",
+            "children",
+            "substancepainter",
+            "3dsmax",
+            "pbr"
+          ],
+          "polygon_count": 150720,
+          "license": "CC Attribution-NonCommercial",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-679c0f112f894623917b0599e9bb9d17",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-679c0f112f894623917b0599e9bb9d17",
+          "thumbnail_url": "https://media.sketchfab.com/models/679c0f112f894623917b0599e9bb9d17/thumbnails/22945152c1724013a9e6483c5cbd009b/ba5d3cf99c1b47549e4e28fdf9f2bd32.jpeg",
+          "tags": [
+            "room",
+            "bed",
+            "pillow"
+          ],
+          "polygon_count": 3302,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-96ed3f6ba55848809dfa8cd505edddae",
+          "title": "Bed Agape",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-96ed3f6ba55848809dfa8cd505edddae",
+          "thumbnail_url": "https://media.sketchfab.com/models/96ed3f6ba55848809dfa8cd505edddae/thumbnails/b78026326451463a9e519ca68b2522a3/448x252.jpeg",
+          "tags": [
+            "render-city",
+            "bed-agape",
+            "greshnov"
+          ],
+          "polygon_count": 336013,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-bddf308e39be4a88a5092930103b5bfa",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-bddf308e39be4a88a5092930103b5bfa",
+          "thumbnail_url": "https://media.sketchfab.com/models/bddf308e39be4a88a5092930103b5bfa/thumbnails/df2edb84db8b438eacb6a181d0f66107/9d72be0e757a41c09fc1485a84d2b06c.jpeg",
+          "tags": [
+            "green",
+            "bed",
+            "white",
+            "pillow",
+            "blanket",
+            "dirt",
+            "furniture",
+            "old",
+            "pbr-texturing",
+            "game",
+            "pbr",
+            "lowpoly",
+            "home",
+            "free",
+            "gameready"
+          ],
+          "polygon_count": 25910,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-a0c4e15f32954c7aba0fa4c632fc10f2",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a0c4e15f32954c7aba0fa4c632fc10f2",
+          "thumbnail_url": "https://media.sketchfab.com/models/a0c4e15f32954c7aba0fa4c632fc10f2/thumbnails/0970f2213ebe40669a3f2f5daaba34d2/89600e3ec7ff4621950731f259e95f54.jpeg",
+          "tags": [
+            "bed",
+            "3dsmax",
+            "3dsmaxpublisher",
+            "interior"
+          ],
+          "polygon_count": 410490,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-8e77fe0f95e84ca6943e8636bc042570",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-8e77fe0f95e84ca6943e8636bc042570",
+          "thumbnail_url": "https://media.sketchfab.com/models/8e77fe0f95e84ca6943e8636bc042570/thumbnails/0b022f99a80b447a9981c43e34b8f2e8/c523525803e94bb3a6ff35dcdb689ee1.jpeg",
+          "tags": [
+            "furniture"
+          ],
+          "polygon_count": 20435,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-b8c16d4b69f64335b46379b119b102b4",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-b8c16d4b69f64335b46379b119b102b4",
+          "thumbnail_url": "https://media.sketchfab.com/models/b8c16d4b69f64335b46379b119b102b4/thumbnails/cbf8f2fcda804c33a95a8e5b1cb74bd8/59c74186e13b4cf19842435dafff9a29.jpeg",
+          "tags": [
+            "modern",
+            "beds",
+            "bed",
+            "archviz",
+            "bedroom",
+            "furniture",
+            "architecture",
+            "bedroomfurniture"
+          ],
+          "polygon_count": 161010,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-223dd9d625504f56b71e63eaff52d1fe",
+          "title": "Bed Minecraft",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-223dd9d625504f56b71e63eaff52d1fe",
+          "thumbnail_url": "https://media.sketchfab.com/models/223dd9d625504f56b71e63eaff52d1fe/thumbnails/98dda7dde04a452abc236ee41222ae1c/781023fd2593483aaac290415308bf1b.jpeg",
+          "tags": [
+            "bed",
+            "minecraft",
+            "model",
+            "pixel",
+            "vieogame"
+          ],
+          "polygon_count": 1352,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-6251708b41514ee6b4fec0e3955c4b69",
+          "title": "Old Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-6251708b41514ee6b4fec0e3955c4b69",
+          "thumbnail_url": "https://media.sketchfab.com/models/6251708b41514ee6b4fec0e3955c4b69/thumbnails/91a603ad4d534ed49f7a89664be06176/ca3e26e021994e4e9bcb0a948f9b588c.jpeg",
+          "tags": [
+            "bed",
+            "furniture",
+            "hospital",
+            "enviroment",
+            "horror"
+          ],
+          "polygon_count": 692,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-a5c57702f2984cec8e6bc0cfdfa91026",
+          "title": "Unseen: Fancy Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a5c57702f2984cec8e6bc0cfdfa91026",
+          "thumbnail_url": "https://media.sketchfab.com/models/a5c57702f2984cec8e6bc0cfdfa91026/thumbnails/c05d49dc5c274f209a2b18d55438c2c6/ae629f35cb134935a336ec672f8e2b2e.jpeg",
+          "tags": [
+            "bed",
+            "furniture"
+          ],
+          "polygon_count": 34308,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-30a491ca2dab4b61adc04bd51d3f45c1",
+          "title": "Bed 06",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-30a491ca2dab4b61adc04bd51d3f45c1",
+          "thumbnail_url": "https://media.sketchfab.com/models/30a491ca2dab4b61adc04bd51d3f45c1/thumbnails/6e5618162f834d668d349450cd2400c3/814a82d50b29477294e6b833395bbe1b.jpeg",
+          "tags": [
+            "bed",
+            "bedroom",
+            "low-poly-game-assets",
+            "interior"
+          ],
+          "polygon_count": 7306,
+          "license": "CC Attribution",
+          "is_free": true
+        }
+      ],
+      "created_at": "2026-05-29T19:09:46.093Z",
+      "ttl_hours": 24
+    },
+    {
+      "query_hash": "05ca3561f0385ecf4dd5d2399fa2e2dd87a2f336dfb35a2bbf5e77880eb5b125",
+      "query_text": "wardrobe",
+      "parsed_intent": {
+        "category": null,
+        "style": null,
+        "room": null,
+        "keywords": [
+          "wardrobe"
+        ],
+        "confidence": "low",
+        "clarification_prompt": "Are you looking for furniture, lighting, or decor items for a specific style (e.g. Modern, Japandi)?"
+      },
+      "results": [
+        {
+          "id": "sketchfab-83637474bca34f04bbf38d26c0e140b2",
+          "title": "Stylized Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-83637474bca34f04bbf38d26c0e140b2",
+          "thumbnail_url": "https://media.sketchfab.com/models/83637474bca34f04bbf38d26c0e140b2/thumbnails/b5dc653cfc32411d85210c93816d874a/d6770db24ae44317ac2040f04bea80c4.jpeg",
+          "tags": [
+            "style",
+            "machinery",
+            "prop",
+            "handpaint",
+            "baked",
+            "furniture",
+            "showcase",
+            "wardrobe",
+            "props",
+            "shadows",
+            "lightning",
+            "unusual",
+            "digitalart",
+            "materials-and-textures",
+            "cartoon",
+            "3d",
+            "art",
+            "pbr",
+            "lowpoly",
+            "conceptart",
+            "design",
+            "hardsurface",
+            "stylized",
+            "fantasy",
+            "concept",
+            "noai"
+          ],
+          "polygon_count": 7815,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-f8307ea3c15b417096255b54ae51468c",
+          "title": "Wardrobe of the Arcane Perfumist",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-f8307ea3c15b417096255b54ae51468c",
+          "thumbnail_url": "https://media.sketchfab.com/models/f8307ea3c15b417096255b54ae51468c/thumbnails/e6d1f662d5824cd0a640a1aea59fbfb2/4951a6cf98674d7c981650ced06f8985.jpeg",
+          "tags": [
+            "alchemist",
+            "wardrobe",
+            "runes",
+            "arcane",
+            "potions",
+            "arcanist",
+            "handpainted",
+            "pbr",
+            "lowpoly",
+            "gameart",
+            "gameasset",
+            "wood",
+            "stylized",
+            "gameready"
+          ],
+          "polygon_count": 17864,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-e48bb01993c7464ea09a02465c87d25d",
+          "title": "Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-e48bb01993c7464ea09a02465c87d25d",
+          "thumbnail_url": "https://media.sketchfab.com/models/e48bb01993c7464ea09a02465c87d25d/thumbnails/b26bd2d45fc7470ab6f38acfbd536967/3d249191735d400bb99d4a6bbbc390a1.jpeg",
+          "tags": [
+            "furniture",
+            "wardrobe",
+            "interior"
+          ],
+          "polygon_count": 786,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-b9db1b526f86472c9cd2f6a925169fd2",
+          "title": "Wooden Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-b9db1b526f86472c9cd2f6a925169fd2",
+          "thumbnail_url": "https://media.sketchfab.com/models/b9db1b526f86472c9cd2f6a925169fd2/thumbnails/209a29c1fe8046d09dd48de66c67f224/ee2640b217d8467aae1d27ed1addc0a4.jpeg",
+          "tags": [
+            "wooden",
+            "chest",
+            "furniture",
+            "dirty",
+            "wardrobe",
+            "old",
+            "peel",
+            "gamereadyasset",
+            "pbr",
+            "lowpoly",
+            "wood",
+            "free",
+            "gameready"
+          ],
+          "polygon_count": 2578,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-89cb6b89ce7644f0ac5a73382b72a80b",
+          "title": "Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-89cb6b89ce7644f0ac5a73382b72a80b",
+          "thumbnail_url": "https://media.sketchfab.com/models/89cb6b89ce7644f0ac5a73382b72a80b/thumbnails/b69d83c086894f5bb98acc82bf2680d1/7e1135c616c84136bdd41f733e376aeb.jpeg",
+          "tags": [
+            "wooden",
+            "dirty",
+            "wardrobe",
+            "old",
+            "substancepainter",
+            "substance",
+            "lowpoly",
+            "wood",
+            "free"
+          ],
+          "polygon_count": 470,
+          "license": "Royalty Free",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-38e46e2adbab4542a4af0bd922a2bd83",
+          "title": "Restaurant Pub wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-38e46e2adbab4542a4af0bd922a2bd83",
+          "thumbnail_url": "https://media.sketchfab.com/models/38e46e2adbab4542a4af0bd922a2bd83/thumbnails/084538f49ee24564956815fa73c779be/88f5b81035504eeaa0dcf9d0b8c2c7fb.jpeg",
+          "tags": [
+            "bar",
+            "restaurant",
+            "pub",
+            "vintage",
+            "classic",
+            "counter",
+            "wardrobe",
+            "unity",
+            "unity3d",
+            "lowpoly"
+          ],
+          "polygon_count": 1512,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-39498c5ba771460cad3caf12b2ac2f92",
+          "title": "Antique wardrobe Free",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-39498c5ba771460cad3caf12b2ac2f92",
+          "thumbnail_url": "https://media.sketchfab.com/models/39498c5ba771460cad3caf12b2ac2f92/thumbnails/e718389944324297b8a032bcc906630b/4aa33825146e45908a17fc6270b0ae84.jpeg",
+          "tags": [
+            "prop",
+            "medieval",
+            "antique",
+            "furniture",
+            "wardrobe",
+            "props",
+            "cabinet",
+            "free3dmodel",
+            "freedownload",
+            "free-download",
+            "freemodel",
+            "downloadfree",
+            "3dr-upload",
+            "substancepainter",
+            "substance",
+            "game",
+            "3d",
+            "blender",
+            "blender3d",
+            "gameart",
+            "free",
+            "gamemodel",
+            "download"
+          ],
+          "polygon_count": 44000,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-d9892e64d3194bc3843be84ecf589b1c",
+          "title": "Antique Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-d9892e64d3194bc3843be84ecf589b1c",
+          "thumbnail_url": "https://media.sketchfab.com/models/d9892e64d3194bc3843be84ecf589b1c/thumbnails/6b8bb789bf1a4e19a6b5ae969359cfab/df6a1e4876fc476595852b405146f58f.jpeg",
+          "tags": [
+            "antique",
+            "furniture",
+            "wardrobe",
+            "antiquity",
+            "free3dmodel",
+            "downloadable",
+            "freedownload",
+            "free-download",
+            "furnituredesign",
+            "freemodel",
+            "furniture-home",
+            "antique-furniture",
+            "free",
+            "download",
+            "vintage-furniture",
+            "antique-art",
+            "antique-props",
+            "antiquewardrobe"
+          ],
+          "polygon_count": 9224,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-b003c56eb67e487d93c7cdc83497a5ba",
+          "title": "wardrobe antique",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-b003c56eb67e487d93c7cdc83497a5ba",
+          "thumbnail_url": "https://media.sketchfab.com/models/b003c56eb67e487d93c7cdc83497a5ba/thumbnails/6b405c49dc864a709a2b137a797572a6/b14217e4f92349268844dd63b631fcaf.jpeg",
+          "tags": [
+            "wooden",
+            "bedroom",
+            "prop",
+            "worn",
+            "furniture",
+            "wardrobe",
+            "old",
+            "armoire",
+            "game-asset",
+            "props-assets",
+            "wardrobe-bed",
+            "pbr-game-ready",
+            "low-poly",
+            "gameready",
+            "wardrobe-wood-texture",
+            "bedroomfurniture"
+          ],
+          "polygon_count": 1832,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-531560e036f64eec985fdf66508f6162",
+          "title": "Wardrobe Dual",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-531560e036f64eec985fdf66508f6162",
+          "thumbnail_url": "https://media.sketchfab.com/models/531560e036f64eec985fdf66508f6162/thumbnails/b0b6524613104ce9a02785b39c96245b/e9104082b97d4e198f2529de90d238e5.jpeg",
+          "tags": [
+            "closet",
+            "wardrobe",
+            "wardrobe-bed",
+            "wardrobe-wood-texture",
+            "bedroomfurniture"
+          ],
+          "polygon_count": 1194,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-10e3fc7ae89c4ff0971defb5ff4e4733",
+          "title": "Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-10e3fc7ae89c4ff0971defb5ff4e4733",
+          "thumbnail_url": "https://media.sketchfab.com/models/10e3fc7ae89c4ff0971defb5ff4e4733/thumbnails/54857c91013f43df87e83e7ee75d7bc9/256x144.jpeg",
+          "tags": [
+            "free-wardrobe",
+            "free-wardrobe-download",
+            "free"
+          ],
+          "polygon_count": 3344,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-8d2a40bb2f3940d3a8d050391327a2de",
+          "title": "Wood Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-8d2a40bb2f3940d3a8d050391327a2de",
+          "thumbnail_url": "https://media.sketchfab.com/models/8d2a40bb2f3940d3a8d050391327a2de/thumbnails/1a729ae65b304f64bf8dc03a33cf7cc3/f47d2dd24f0844c890a40512e1f5e08a.jpeg",
+          "tags": [
+            "wardrobe",
+            "substanceblender",
+            "substancepainter",
+            "3d",
+            "wood"
+          ],
+          "polygon_count": 1096,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-9e194868da754d55afc876127dc8f74b",
+          "title": "Antique Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-9e194868da754d55afc876127dc8f74b",
+          "thumbnail_url": "https://media.sketchfab.com/models/9e194868da754d55afc876127dc8f74b/thumbnails/56d040fdc5b44fafa89007cd83be1cfc/6157f98275e14af195a1eeb9d8096898.jpeg",
+          "tags": [
+            "wooden",
+            "historical",
+            "antique",
+            "wardrobe",
+            "old",
+            "substance",
+            "game",
+            "blender",
+            "pbr",
+            "wood",
+            "textured",
+            "gameready"
+          ],
+          "polygon_count": 8372,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-a3c221e5504d40a8ba019f8f1bf5ab0e",
+          "title": "Antique Wooden Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a3c221e5504d40a8ba019f8f1bf5ab0e",
+          "thumbnail_url": "https://media.sketchfab.com/models/a3c221e5504d40a8ba019f8f1bf5ab0e/thumbnails/5368961f6fd34038a1141d289a563b23/531199209d464b368092e60526e28709.jpeg",
+          "tags": [
+            "wooden",
+            "historic",
+            "antique",
+            "furniture",
+            "dirty",
+            "wardrobe",
+            "grunge",
+            "old",
+            "18th-century",
+            "1800s",
+            "lowpoly",
+            "wood"
+          ],
+          "polygon_count": 2432,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-a66edd17640b441195c0cdf32a18fdbb",
+          "title": "Modern Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a66edd17640b441195c0cdf32a18fdbb",
+          "thumbnail_url": "https://media.sketchfab.com/models/a66edd17640b441195c0cdf32a18fdbb/thumbnails/2472054eed0e4958aa03b191e86c0eef/9b5f7be6a7e34979abf64a7baf8c16b4.jpeg",
+          "tags": [
+            "closet",
+            "clothes",
+            "wardrobe",
+            "bedroomfurniture"
+          ],
+          "polygon_count": 5328,
+          "license": "Standard",
+          "is_free": false
+        },
+        {
+          "id": "sketchfab-2724f2fd39c042e7a6980ae700abb0c6",
+          "title": "Wood Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-2724f2fd39c042e7a6980ae700abb0c6",
+          "thumbnail_url": "https://media.sketchfab.com/models/2724f2fd39c042e7a6980ae700abb0c6/thumbnails/0aa76d5f8e374a079b26292bb13fc61a/bb877c8bb48e4e5cb671d07a2dbdea35.jpeg",
+          "tags": [
+            "wardrobe",
+            "3d",
+            "model",
+            "wood"
+          ],
+          "polygon_count": 3164,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-779508b3e7d64fe3a7eed7be5037534f",
+          "title": "Chair, table, wardrobe, suitcase furniture",
+          "category": "Chair",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-779508b3e7d64fe3a7eed7be5037534f",
+          "thumbnail_url": "https://media.sketchfab.com/models/779508b3e7d64fe3a7eed7be5037534f/thumbnails/8a449f82892842499eb3ddb6f5d41599/479c0b18441b4c0f949745a210adc223.jpeg",
+          "tags": [
+            "chairs",
+            "furniture",
+            "table",
+            "chair"
+          ],
+          "polygon_count": 749364,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-011da048798d4644b831ce39c9b6d43f",
+          "title": "wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-011da048798d4644b831ce39c9b6d43f",
+          "thumbnail_url": "https://media.sketchfab.com/models/011da048798d4644b831ce39c9b6d43f/thumbnails/8d16eeed2b8246a9ac5bb50d223af48a/4895ae04aaca4b249e5ec982b23a4af3.jpeg",
+          "tags": [
+            "wardrobe"
+          ],
+          "polygon_count": 64,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-763b2209cc7d40859bf07915ee3cae24",
+          "title": "[HW XYZ School] Wardrobe variations",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-763b2209cc7d40859bf07915ee3cae24",
+          "thumbnail_url": "https://media.sketchfab.com/models/763b2209cc7d40859bf07915ee3cae24/thumbnails/f4575be3b8b747cea1a11fd22965a785/6825b22b45654e5e841ca28a09acfe41.jpeg",
+          "tags": [
+            "furniture",
+            "wardrobe",
+            "xyz-school",
+            "draftpunk",
+            "xyzhomework"
+          ],
+          "polygon_count": 86348,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-47270ac8a40c4af8bb55d076b159122a",
+          "title": "Wardrobe Classic",
+          "category": "Storage",
+          "style": "Luxury",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-47270ac8a40c4af8bb55d076b159122a",
+          "thumbnail_url": "https://media.sketchfab.com/models/47270ac8a40c4af8bb55d076b159122a/thumbnails/5ab45af06505451a94767c8967ed2eea/383310ea5e5e42e99491ada024981483.jpeg",
+          "tags": [
+            "room",
+            "closet",
+            "archviz",
+            "bedroom",
+            "classic",
+            "furniture",
+            "wardrobe",
+            "free",
+            "interior"
+          ],
+          "polygon_count": 30174,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-f9dd8aa0dd684049911352fa5864ce0c",
+          "title": "Soviet Old Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-f9dd8aa0dd684049911352fa5864ce0c",
+          "thumbnail_url": "https://media.sketchfab.com/models/f9dd8aa0dd684049911352fa5864ce0c/thumbnails/4b103bea504544a9a986453fd9d6afdb/c65d5bc429ec4a83bb60ac5462e3f04f.jpeg",
+          "tags": [
+            "soviet",
+            "furniture",
+            "wardrobe",
+            "old",
+            "ussr",
+            "stalker",
+            "game-ready",
+            "game"
+          ],
+          "polygon_count": 1476,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-6cf5500314b34485b88e72d9a53b4855",
+          "title": "Wardrobe Rack",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-6cf5500314b34485b88e72d9a53b4855",
+          "thumbnail_url": "https://media.sketchfab.com/models/6cf5500314b34485b88e72d9a53b4855/thumbnails/629c0943c7654af4b369686ed9d3b1bd/34b8233239754b95a4f9425478689f2a.jpeg",
+          "tags": [
+            "rack",
+            "clothes",
+            "wardrobe",
+            "hangers"
+          ],
+          "polygon_count": 4141,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-37954d951eb24f23a4956df5a683bb92",
+          "title": "SB Walk-in Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-37954d951eb24f23a4956df5a683bb92",
+          "thumbnail_url": "https://media.sketchfab.com/models/37954d951eb24f23a4956df5a683bb92/thumbnails/f6be79fea65744b381dab9a987b96a79/d65d935526014f29ad1b61e4e69717f6.jpeg",
+          "tags": [
+            "wardrobe"
+          ],
+          "polygon_count": 13268,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-e8e95c21b01f4966aa1ea60540ccb6d5",
+          "title": "Wardrobe wall",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-e8e95c21b01f4966aa1ea60540ccb6d5",
+          "thumbnail_url": "https://media.sketchfab.com/models/e8e95c21b01f4966aa1ea60540ccb6d5/thumbnails/6cb8848ad85741bcbdc0802105d6966f/56c4a1dd704448cd9f010d0054062309.jpeg",
+          "tags": [
+            "room",
+            "cloth",
+            "clothes",
+            "wardrobe",
+            "rooms",
+            "robes",
+            "glass",
+            "house",
+            "interior",
+            "clothing"
+          ],
+          "polygon_count": 35856,
+          "license": "Standard",
+          "is_free": false
+        }
+      ],
+      "created_at": "2026-05-29T19:10:09.638Z",
+      "ttl_hours": 24
+    },
+    {
+      "query_hash": "791e32d4606217a4b219b7ef8edf6d1ce29730ca5d19c896dd378bbf2a098112",
+      "query_text": "chair table lamp rug sofa bookshelf",
+      "parsed_intent": {
+        "category": "Sofa",
+        "style": null,
+        "room": null,
+        "keywords": [
+          "chair",
+          "table",
+          "lamp",
+          "rug",
+          "sofa",
+          "bookshelf"
+        ],
+        "confidence": "high",
+        "clarification_prompt": null
+      },
+      "results": [],
+      "created_at": "2026-05-29T19:10:51.174Z",
+      "ttl_hours": 24
+    },
+    {
+      "query_hash": "014ac814a5be10c760a88341c7d2ce8984e98e3f3fb5e13ed1868f79a3821807",
+      "query_text": "wardrobe",
+      "parsed_intent": {
+        "category": null,
+        "style": null,
+        "room": null,
+        "keywords": [
+          "wardrobe"
+        ],
+        "confidence": "low",
+        "clarification_prompt": "Are you looking for furniture, lighting, or decor items for a specific style (e.g. Modern, Japandi)?"
+      },
+      "results": [
+        {
+          "id": "sketchfab-83637474bca34f04bbf38d26c0e140b2",
+          "title": "Stylized Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-83637474bca34f04bbf38d26c0e140b2",
+          "thumbnail_url": "https://media.sketchfab.com/models/83637474bca34f04bbf38d26c0e140b2/thumbnails/b5dc653cfc32411d85210c93816d874a/d6770db24ae44317ac2040f04bea80c4.jpeg",
+          "tags": [
+            "style",
+            "machinery",
+            "prop",
+            "handpaint",
+            "baked",
+            "furniture",
+            "showcase",
+            "wardrobe",
+            "props",
+            "shadows",
+            "lightning",
+            "unusual",
+            "digitalart",
+            "materials-and-textures",
+            "cartoon",
+            "3d",
+            "art",
+            "pbr",
+            "lowpoly",
+            "conceptart",
+            "design",
+            "hardsurface",
+            "stylized",
+            "fantasy",
+            "concept",
+            "noai"
+          ],
+          "polygon_count": 7815,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-e48bb01993c7464ea09a02465c87d25d",
+          "title": "Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-e48bb01993c7464ea09a02465c87d25d",
+          "thumbnail_url": "https://media.sketchfab.com/models/e48bb01993c7464ea09a02465c87d25d/thumbnails/b26bd2d45fc7470ab6f38acfbd536967/3d249191735d400bb99d4a6bbbc390a1.jpeg",
+          "tags": [
+            "furniture",
+            "wardrobe",
+            "interior"
+          ],
+          "polygon_count": 786,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-38e46e2adbab4542a4af0bd922a2bd83",
+          "title": "Restaurant Pub wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-38e46e2adbab4542a4af0bd922a2bd83",
+          "thumbnail_url": "https://media.sketchfab.com/models/38e46e2adbab4542a4af0bd922a2bd83/thumbnails/084538f49ee24564956815fa73c779be/88f5b81035504eeaa0dcf9d0b8c2c7fb.jpeg",
+          "tags": [
+            "bar",
+            "restaurant",
+            "pub",
+            "vintage",
+            "classic",
+            "counter",
+            "wardrobe",
+            "unity",
+            "unity3d",
+            "lowpoly"
+          ],
+          "polygon_count": 1512,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-39498c5ba771460cad3caf12b2ac2f92",
+          "title": "Antique wardrobe Free",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-39498c5ba771460cad3caf12b2ac2f92",
+          "thumbnail_url": "https://media.sketchfab.com/models/39498c5ba771460cad3caf12b2ac2f92/thumbnails/e718389944324297b8a032bcc906630b/4aa33825146e45908a17fc6270b0ae84.jpeg",
+          "tags": [
+            "prop",
+            "medieval",
+            "antique",
+            "furniture",
+            "wardrobe",
+            "props",
+            "cabinet",
+            "free3dmodel",
+            "freedownload",
+            "free-download",
+            "freemodel",
+            "downloadfree",
+            "3dr-upload",
+            "substancepainter",
+            "substance",
+            "game",
+            "3d",
+            "blender",
+            "blender3d",
+            "gameart",
+            "free",
+            "gamemodel",
+            "download"
+          ],
+          "polygon_count": 44000,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-d9892e64d3194bc3843be84ecf589b1c",
+          "title": "Antique Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-d9892e64d3194bc3843be84ecf589b1c",
+          "thumbnail_url": "https://media.sketchfab.com/models/d9892e64d3194bc3843be84ecf589b1c/thumbnails/6b8bb789bf1a4e19a6b5ae969359cfab/df6a1e4876fc476595852b405146f58f.jpeg",
+          "tags": [
+            "antique",
+            "furniture",
+            "wardrobe",
+            "antiquity",
+            "free3dmodel",
+            "downloadable",
+            "freedownload",
+            "free-download",
+            "furnituredesign",
+            "freemodel",
+            "furniture-home",
+            "antique-furniture",
+            "free",
+            "download",
+            "vintage-furniture",
+            "antique-art",
+            "antique-props",
+            "antiquewardrobe"
+          ],
+          "polygon_count": 9224,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-b003c56eb67e487d93c7cdc83497a5ba",
+          "title": "wardrobe antique",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-b003c56eb67e487d93c7cdc83497a5ba",
+          "thumbnail_url": "https://media.sketchfab.com/models/b003c56eb67e487d93c7cdc83497a5ba/thumbnails/6b405c49dc864a709a2b137a797572a6/b14217e4f92349268844dd63b631fcaf.jpeg",
+          "tags": [
+            "wooden",
+            "bedroom",
+            "prop",
+            "worn",
+            "furniture",
+            "wardrobe",
+            "old",
+            "armoire",
+            "game-asset",
+            "props-assets",
+            "wardrobe-bed",
+            "pbr-game-ready",
+            "low-poly",
+            "gameready",
+            "wardrobe-wood-texture",
+            "bedroomfurniture"
+          ],
+          "polygon_count": 1832,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-531560e036f64eec985fdf66508f6162",
+          "title": "Wardrobe Dual",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-531560e036f64eec985fdf66508f6162",
+          "thumbnail_url": "https://media.sketchfab.com/models/531560e036f64eec985fdf66508f6162/thumbnails/b0b6524613104ce9a02785b39c96245b/e9104082b97d4e198f2529de90d238e5.jpeg",
+          "tags": [
+            "closet",
+            "wardrobe",
+            "wardrobe-bed",
+            "wardrobe-wood-texture",
+            "bedroomfurniture"
+          ],
+          "polygon_count": 1194,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-10e3fc7ae89c4ff0971defb5ff4e4733",
+          "title": "Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-10e3fc7ae89c4ff0971defb5ff4e4733",
+          "thumbnail_url": "https://media.sketchfab.com/models/10e3fc7ae89c4ff0971defb5ff4e4733/thumbnails/54857c91013f43df87e83e7ee75d7bc9/256x144.jpeg",
+          "tags": [
+            "free-wardrobe",
+            "free-wardrobe-download",
+            "free"
+          ],
+          "polygon_count": 3344,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-8d2a40bb2f3940d3a8d050391327a2de",
+          "title": "Wood Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-8d2a40bb2f3940d3a8d050391327a2de",
+          "thumbnail_url": "https://media.sketchfab.com/models/8d2a40bb2f3940d3a8d050391327a2de/thumbnails/1a729ae65b304f64bf8dc03a33cf7cc3/f47d2dd24f0844c890a40512e1f5e08a.jpeg",
+          "tags": [
+            "wardrobe",
+            "substanceblender",
+            "substancepainter",
+            "3d",
+            "wood"
+          ],
+          "polygon_count": 1096,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-9e194868da754d55afc876127dc8f74b",
+          "title": "Antique Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-9e194868da754d55afc876127dc8f74b",
+          "thumbnail_url": "https://media.sketchfab.com/models/9e194868da754d55afc876127dc8f74b/thumbnails/56d040fdc5b44fafa89007cd83be1cfc/6157f98275e14af195a1eeb9d8096898.jpeg",
+          "tags": [
+            "wooden",
+            "historical",
+            "antique",
+            "wardrobe",
+            "old",
+            "substance",
+            "game",
+            "blender",
+            "pbr",
+            "wood",
+            "textured",
+            "gameready"
+          ],
+          "polygon_count": 8372,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-a3c221e5504d40a8ba019f8f1bf5ab0e",
+          "title": "Antique Wooden Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a3c221e5504d40a8ba019f8f1bf5ab0e",
+          "thumbnail_url": "https://media.sketchfab.com/models/a3c221e5504d40a8ba019f8f1bf5ab0e/thumbnails/5368961f6fd34038a1141d289a563b23/531199209d464b368092e60526e28709.jpeg",
+          "tags": [
+            "wooden",
+            "historic",
+            "antique",
+            "furniture",
+            "dirty",
+            "wardrobe",
+            "grunge",
+            "old",
+            "18th-century",
+            "1800s",
+            "lowpoly",
+            "wood"
+          ],
+          "polygon_count": 2432,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-2724f2fd39c042e7a6980ae700abb0c6",
+          "title": "Wood Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-2724f2fd39c042e7a6980ae700abb0c6",
+          "thumbnail_url": "https://media.sketchfab.com/models/2724f2fd39c042e7a6980ae700abb0c6/thumbnails/0aa76d5f8e374a079b26292bb13fc61a/bb877c8bb48e4e5cb671d07a2dbdea35.jpeg",
+          "tags": [
+            "wardrobe",
+            "3d",
+            "model",
+            "wood"
+          ],
+          "polygon_count": 3164,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-011da048798d4644b831ce39c9b6d43f",
+          "title": "wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-011da048798d4644b831ce39c9b6d43f",
+          "thumbnail_url": "https://media.sketchfab.com/models/011da048798d4644b831ce39c9b6d43f/thumbnails/8d16eeed2b8246a9ac5bb50d223af48a/4895ae04aaca4b249e5ec982b23a4af3.jpeg",
+          "tags": [
+            "wardrobe"
+          ],
+          "polygon_count": 64,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-763b2209cc7d40859bf07915ee3cae24",
+          "title": "[HW XYZ School] Wardrobe variations",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-763b2209cc7d40859bf07915ee3cae24",
+          "thumbnail_url": "https://media.sketchfab.com/models/763b2209cc7d40859bf07915ee3cae24/thumbnails/f4575be3b8b747cea1a11fd22965a785/6825b22b45654e5e841ca28a09acfe41.jpeg",
+          "tags": [
+            "furniture",
+            "wardrobe",
+            "xyz-school",
+            "draftpunk",
+            "xyzhomework"
+          ],
+          "polygon_count": 86348,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-47270ac8a40c4af8bb55d076b159122a",
+          "title": "Wardrobe Classic",
+          "category": "Storage",
+          "style": "Luxury",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-47270ac8a40c4af8bb55d076b159122a",
+          "thumbnail_url": "https://media.sketchfab.com/models/47270ac8a40c4af8bb55d076b159122a/thumbnails/5ab45af06505451a94767c8967ed2eea/383310ea5e5e42e99491ada024981483.jpeg",
+          "tags": [
+            "room",
+            "closet",
+            "archviz",
+            "bedroom",
+            "classic",
+            "furniture",
+            "wardrobe",
+            "free",
+            "interior"
+          ],
+          "polygon_count": 30174,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-f9dd8aa0dd684049911352fa5864ce0c",
+          "title": "Soviet Old Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-f9dd8aa0dd684049911352fa5864ce0c",
+          "thumbnail_url": "https://media.sketchfab.com/models/f9dd8aa0dd684049911352fa5864ce0c/thumbnails/4b103bea504544a9a986453fd9d6afdb/c65d5bc429ec4a83bb60ac5462e3f04f.jpeg",
+          "tags": [
+            "soviet",
+            "furniture",
+            "wardrobe",
+            "old",
+            "ussr",
+            "stalker",
+            "game-ready",
+            "game"
+          ],
+          "polygon_count": 1476,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-6cf5500314b34485b88e72d9a53b4855",
+          "title": "Wardrobe Rack",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-6cf5500314b34485b88e72d9a53b4855",
+          "thumbnail_url": "https://media.sketchfab.com/models/6cf5500314b34485b88e72d9a53b4855/thumbnails/629c0943c7654af4b369686ed9d3b1bd/34b8233239754b95a4f9425478689f2a.jpeg",
+          "tags": [
+            "rack",
+            "clothes",
+            "wardrobe",
+            "hangers"
+          ],
+          "polygon_count": 4141,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-37954d951eb24f23a4956df5a683bb92",
+          "title": "SB Walk-in Wardrobe",
+          "category": "Storage",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-37954d951eb24f23a4956df5a683bb92",
+          "thumbnail_url": "https://media.sketchfab.com/models/37954d951eb24f23a4956df5a683bb92/thumbnails/f6be79fea65744b381dab9a987b96a79/d65d935526014f29ad1b61e4e69717f6.jpeg",
+          "tags": [
+            "wardrobe"
+          ],
+          "polygon_count": 13268,
+          "license": "CC Attribution",
+          "is_free": true
+        }
+      ],
+      "created_at": "2026-05-29T19:10:56.217Z",
+      "ttl_hours": 24
+    },
+    {
+      "query_hash": "826c642848944494e5fde0ded70b10eedef62c94d0636e4b0f86f0d926ccd231",
+      "query_text": "bed",
+      "parsed_intent": {
+        "category": null,
+        "style": null,
+        "room": "Bedroom",
+        "keywords": [
+          "bed"
+        ],
+        "confidence": "low",
+        "clarification_prompt": "Are you looking for furniture, lighting, or decor items for a specific style (e.g. Modern, Japandi)?"
+      },
+      "results": [
+        {
+          "id": "sketchfab-f8c13a19e84343e7b644c19f7b9488d3",
+          "title": "Hospital Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-f8c13a19e84343e7b644c19f7b9488d3",
+          "thumbnail_url": "https://media.sketchfab.com/models/f8c13a19e84343e7b644c19f7b9488d3/thumbnails/4c6e043a5ae5482d9e9bb2383b35fb89/def95e7134a4422a8633f840bf2ba5b2.jpeg",
+          "tags": [
+            "bed",
+            "rusty",
+            "hospital",
+            "old",
+            "game",
+            "horror"
+          ],
+          "polygon_count": 3988,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-e192841259554d1cabb08c7a8180be9f",
+          "title": "TinyLivingPack",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-e192841259554d1cabb08c7a8180be9f",
+          "thumbnail_url": "https://media.sketchfab.com/models/e192841259554d1cabb08c7a8180be9f/thumbnails/ac7d304e4f4148cbb9f02058b665f531/dedcea21f598402aadc010d24c2e9a05.jpeg",
+          "tags": [
+            "room",
+            "sofa",
+            "bed",
+            "tv",
+            "table",
+            "toilet",
+            "carpet",
+            "asset",
+            "pamir",
+            "livingroom"
+          ],
+          "polygon_count": 16142,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-679c0f112f894623917b0599e9bb9d17",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-679c0f112f894623917b0599e9bb9d17",
+          "thumbnail_url": "https://media.sketchfab.com/models/679c0f112f894623917b0599e9bb9d17/thumbnails/22945152c1724013a9e6483c5cbd009b/ba5d3cf99c1b47549e4e28fdf9f2bd32.jpeg",
+          "tags": [
+            "room",
+            "bed",
+            "pillow"
+          ],
+          "polygon_count": 3302,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-8e77fe0f95e84ca6943e8636bc042570",
+          "title": "Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-8e77fe0f95e84ca6943e8636bc042570",
+          "thumbnail_url": "https://media.sketchfab.com/models/8e77fe0f95e84ca6943e8636bc042570/thumbnails/0b022f99a80b447a9981c43e34b8f2e8/c523525803e94bb3a6ff35dcdb689ee1.jpeg",
+          "tags": [
+            "furniture"
+          ],
+          "polygon_count": 20435,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-223dd9d625504f56b71e63eaff52d1fe",
+          "title": "Bed Minecraft",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-223dd9d625504f56b71e63eaff52d1fe",
+          "thumbnail_url": "https://media.sketchfab.com/models/223dd9d625504f56b71e63eaff52d1fe/thumbnails/98dda7dde04a452abc236ee41222ae1c/781023fd2593483aaac290415308bf1b.jpeg",
+          "tags": [
+            "bed",
+            "minecraft",
+            "model",
+            "pixel",
+            "vieogame"
+          ],
+          "polygon_count": 1352,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-6251708b41514ee6b4fec0e3955c4b69",
+          "title": "Old Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-6251708b41514ee6b4fec0e3955c4b69",
+          "thumbnail_url": "https://media.sketchfab.com/models/6251708b41514ee6b4fec0e3955c4b69/thumbnails/91a603ad4d534ed49f7a89664be06176/ca3e26e021994e4e9bcb0a948f9b588c.jpeg",
+          "tags": [
+            "bed",
+            "furniture",
+            "hospital",
+            "enviroment",
+            "horror"
+          ],
+          "polygon_count": 692,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-a5c57702f2984cec8e6bc0cfdfa91026",
+          "title": "Unseen: Fancy Bed",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a5c57702f2984cec8e6bc0cfdfa91026",
+          "thumbnail_url": "https://media.sketchfab.com/models/a5c57702f2984cec8e6bc0cfdfa91026/thumbnails/c05d49dc5c274f209a2b18d55438c2c6/ae629f35cb134935a336ec672f8e2b2e.jpeg",
+          "tags": [
+            "bed",
+            "furniture"
+          ],
+          "polygon_count": 34308,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-30a491ca2dab4b61adc04bd51d3f45c1",
+          "title": "Bed 06",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-30a491ca2dab4b61adc04bd51d3f45c1",
+          "thumbnail_url": "https://media.sketchfab.com/models/30a491ca2dab4b61adc04bd51d3f45c1/thumbnails/6e5618162f834d668d349450cd2400c3/814a82d50b29477294e6b833395bbe1b.jpeg",
+          "tags": [
+            "bed",
+            "bedroom",
+            "low-poly-game-assets",
+            "interior"
+          ],
+          "polygon_count": 7306,
+          "license": "CC Attribution",
+          "is_free": true
+        }
+      ],
+      "created_at": "2026-05-29T19:12:22.768Z",
+      "ttl_hours": 24
+    },
+    {
+      "query_hash": "8e9f47b2d2c0bebba8f0553aa266601c364d45c7a664b0ab381a51fae179cdfd",
+      "query_text": "lights",
+      "parsed_intent": {
+        "category": null,
+        "style": null,
+        "room": null,
+        "keywords": [
+          "lights"
+        ],
+        "confidence": "low",
+        "clarification_prompt": "Are you looking for furniture, lighting, or decor items for a specific style (e.g. Modern, Japandi)?"
+      },
+      "results": [
+        {
+          "id": "sketchfab-bca96f873b0743f88d61cd12b0750507",
+          "title": "Fluorecent lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-bca96f873b0743f88d61cd12b0750507",
+          "thumbnail_url": "https://media.sketchfab.com/models/bca96f873b0743f88d61cd12b0750507/thumbnails/73bd3944da964771a518bd08542ef298/cbe14146aa8e4e2da5ac6304a6f044bb.jpeg",
+          "tags": [
+            "lamp",
+            "lights",
+            "university",
+            "unreal",
+            "engine",
+            "teesside",
+            "pbr",
+            "free",
+            "gameready",
+            "fluorecent"
+          ],
+          "polygon_count": 1268,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-6413f8ee17ed46199feca4ca4efe761b",
+          "title": "Christmas Lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-6413f8ee17ed46199feca4ca4efe761b",
+          "thumbnail_url": "https://media.sketchfab.com/models/6413f8ee17ed46199feca4ca4efe761b/thumbnails/af54f605bd8b45cfb0a6325a61c13ed9/1059a94abc3b4745a8c97a3a057f271a.jpeg",
+          "tags": [
+            "winter",
+            "fun",
+            "christmas",
+            "birthday",
+            "neon",
+            "festive",
+            "decoration",
+            "light"
+          ],
+          "polygon_count": 72660,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-5ffe0bfbecb24a0d8c799fd218365a04",
+          "title": "Christmas Lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-5ffe0bfbecb24a0d8c799fd218365a04",
+          "thumbnail_url": "https://media.sketchfab.com/models/5ffe0bfbecb24a0d8c799fd218365a04/thumbnails/fdb94e9fc0f04751892fe2020933cdad/448.jpeg",
+          "tags": [
+            "christmas-lights"
+          ],
+          "polygon_count": 2476,
+          "license": "CC Attribution-ShareAlike",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-37fa8f43183c47ba865a3bd7cb35070a",
+          "title": "Abstract 3D graffiti",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-37fa8f43183c47ba865a3bd7cb35070a",
+          "thumbnail_url": "https://media.sketchfab.com/models/37fa8f43183c47ba865a3bd7cb35070a/thumbnails/57fec9f427fb4b7aa2ec877150d781fe/1ad366f199f64ec382307243a61172fa.jpeg",
+          "tags": [],
+          "polygon_count": 16092,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-82a67d28bc554f29b70c3300dc06bc3d",
+          "title": "Fairy Lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-82a67d28bc554f29b70c3300dc06bc3d",
+          "thumbnail_url": "https://media.sketchfab.com/models/82a67d28bc554f29b70c3300dc06bc3d/thumbnails/3fd11c3a82fe4affa74e4390fc97f3e9/41fa0c7696f8481d87e33d7fa8b69534.jpeg",
+          "tags": [
+            "lights",
+            "fairy",
+            "faerie"
+          ],
+          "polygon_count": 7980,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-722a05e3578c40d2be21c00b5d17c73d",
+          "title": "Christmas Lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-722a05e3578c40d2be21c00b5d17c73d",
+          "thumbnail_url": "https://media.sketchfab.com/models/722a05e3578c40d2be21c00b5d17c73d/thumbnails/cff4e2394ee442299cb16d608d2af8a6/f8d2e88d08e64ad4acad80cc332ac539.jpeg",
+          "tags": [
+            "christmas",
+            "christmaslights",
+            "twinkle"
+          ],
+          "polygon_count": 98616,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-fbc50a68b5b84abbb6fa67be74b39369",
+          "title": "Construction Lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-fbc50a68b5b84abbb6fa67be74b39369",
+          "thumbnail_url": "https://media.sketchfab.com/models/fbc50a68b5b84abbb6fa67be74b39369/thumbnails/a141aac53dcb4923bcf1131203511a10/256x144.jpeg",
+          "tags": [
+            "lamps",
+            "spotlight",
+            "lighting",
+            "light"
+          ],
+          "polygon_count": 6152,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-71853da424aa4b208e14f6cf430339ae",
+          "title": "Street lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-71853da424aa4b208e14f6cf430339ae",
+          "thumbnail_url": "https://media.sketchfab.com/models/71853da424aa4b208e14f6cf430339ae/thumbnails/f4fc3731318043c590979621903239d6/448x252.jpeg",
+          "tags": [
+            "streetlight",
+            "blender3d",
+            "free"
+          ],
+          "polygon_count": 3391,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-a8b699e537674ce8a6f12230233740d7",
+          "title": "Fairy Lights",
+          "category": "Lighting",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-a8b699e537674ce8a6f12230233740d7",
+          "thumbnail_url": "https://media.sketchfab.com/models/a8b699e537674ce8a6f12230233740d7/thumbnails/c316e461a56945e99c823fef6bcf3396/4ad855d58f9643d6bd204beef5e6bbd3.jpeg",
+          "tags": [],
+          "polygon_count": 3432,
+          "license": "CC Attribution",
+          "is_free": true
+        }
+      ],
+      "created_at": "2026-05-29T19:13:05.925Z",
+      "ttl_hours": 24
+    },
+    {
+      "query_hash": "41e77a69e228ba349ab2792a4c41714d4992216db28e0e2d68aab8901348cb2a",
+      "query_text": "panel lights",
+      "parsed_intent": {
+        "category": null,
+        "style": null,
+        "room": null,
+        "keywords": [
+          "panel",
+          "lights"
+        ],
+        "confidence": "low",
+        "clarification_prompt": "Are you looking for furniture, lighting, or decor items for a specific style (e.g. Modern, Japandi)?"
+      },
+      "results": [
+        {
+          "id": "sketchfab-c4fc41058f5c4d21968e4f76e3f505a7",
+          "title": "Sci-fi Power Panel Switch",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-c4fc41058f5c4d21968e4f76e3f505a7",
+          "thumbnail_url": "https://media.sketchfab.com/models/c4fc41058f5c4d21968e4f76e3f505a7/thumbnails/b053d4dbdd2e41a2b55e2118f6c294a3/4b80d0b2cf4e44b19129c5a04a457151.jpeg",
+          "tags": [
+            "switch",
+            "unreal",
+            "panel",
+            "game-ready",
+            "unreal-engine",
+            "unrealengine",
+            "maya",
+            "low-poly",
+            "game",
+            "lowpoly",
+            "scifi",
+            "sci-fi",
+            "gameready",
+            "powerpanel",
+            "powerswitch",
+            "noai"
+          ],
+          "polygon_count": 864,
+          "license": "CC Attribution",
+          "is_free": true
+        },
+        {
+          "id": "sketchfab-2cb12de731ac49d2a92db5c5fdd2dc4b",
+          "title": "Poppy Playtime Controls Panel Pack C",
+          "category": "Decor",
+          "style": "Modern",
+          "source": "Sketchfab",
+          "source_url": "https://sketchfab.com/3d-models/none-2cb12de731ac49d2a92db5c5fdd2dc4b",
+          "thumbnail_url": "https://media.sketchfab.com/models/2cb12de731ac49d2a92db5c5fdd2dc4b/thumbnails/a65187b386944b7788614e0cb1b0eb50/c0d56c21a1024af38667dd334b0561a4.jpeg",
+          "tags": [
+            "models",
+            "poppyplaytime",
+            "poppyplaytimechapter2",
+            "poppyplaytimechapter1",
+            "poppy-playtime-chapter-1",
+            "poppy-playtime-chapter-2",
+            "poppyplaytimechapter3",
+            "poppy-playtime-chapter-3"
+          ],
+          "polygon_count": 43472,
+          "license": "Free Standard",
+          "is_free": true
+        }
+      ],
+      "created_at": "2026-05-29T19:13:56.440Z",
+      "ttl_hours": 24
+    },
+    {
+      "query_hash": "d99b2a5d42bf84a7a0eff88725dac2968b4cd0011926e8396cfc8df9d1684090",
+      "query_text": "surface lights",
+      "parsed_intent": {
+        "category": null,
+        "style": null,
+        "room": null,
+        "keywords": [
+          "surface",
+          "lights"
+        ],
+        "confidence": "low",
+        "clarification_prompt": "Are you looking for furniture, lighting, or decor items for a specific style (e.g. Modern, Japandi)?"
+      },
+      "results": [],
+      "created_at": "2026-05-29T19:14:14.255Z",
+      "ttl_hours": 24
+    }
+  ]
+}
